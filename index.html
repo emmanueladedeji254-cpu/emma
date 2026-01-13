@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Tell browser this is UTF-8 text -->
+    <meta charset="UTF-8">
+    <!-- Make it work on phones/tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title (shows in browser tab) -->
+    <title>Portfolio - Your Name</title>
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for nice text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Your portfolio name/logo -->
+            <div class="logo">Your Portfolio</div>
+            <!-- Navigation links -->
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- Menu button for phones -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION (BIG WELCOME SECTION) ===== -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="hero-content">
+            <!-- Main heading - UPDATE THIS WITH YOUR NAME -->
+            <h1 class="hero-title">Hi, I'm <span class="gradient-text">Your Name</span></h1>
+            <!-- Your job title -->
+            <p class="hero-subtitle">Web Developer | E-Commerce Specialist</p>
+            <!-- Short description -->
+            <p class="hero-description">Creating professional websites for businesses, schools, and fitness centers</p>
+            <!-- Button to jump to projects -->
+            <a href="#projects" class="cta-button">View My Work</a>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="hero-scroll">
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <!-- Write about yourself here -->
+                    <p>I'm a web developer specializing in building professional websites for e-commerce businesses, schools, and fitness centers. I create responsive, user-friendly websites that help businesses grow and connect with their customers.</p>
+                    <p>I focus on clean code, fast loading times, and beautiful designs that work perfectly on all devices. My expertise covers HTML, CSS, and JavaScript to deliver high-quality web solutions.</p>
+                    <div class="skills">
+                        <h3>Skills</h3>
+                        <div class="skills-grid">
+                            <span class="skill-tag">JavaScript</span>
+                           <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">CSS/HTML</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                            <span class="skill-tag">Web Design</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- EDIT: Change these numbers and labels -->
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>5+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>0+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat">
+                        <h3>1+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <!-- EDIT: You can copy/paste this card to add more projects -->
+            <div class="projects-grid">
+                <!-- PROJECT 1: E-COMMERCE WEBSITE -->
+                <div class="project-card">
+                    <!-- Color of the project card header -->
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="project-content">
+                        <h3>Online Store</h3>
+                        <p>A complete e-commerce website with product catalog, shopping cart, payment processing, and order management. Perfect for selling products online.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: SCHOOL WEBSITE -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="project-content">
+                        <h3>School Website</h3>
+                        <p>A professional school website with information about courses, teachers, student portal, news, and contact forms. Helps schools connect with students and parents.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3: GYM WEBSITE -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="project-content">
+                        <h3>Fitness Gym Website</h3>
+                        <p>A modern gym website featuring membership plans, class schedules, trainer profiles, booking system, and workout tips. Great for fitness businesses.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-subtitle">Got a project in mind? Let's create something amazing together!</p>
+            <div class="contact-content">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <!-- EDIT: Change to your email -->
+                        <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>💼 LinkedIn</h3>
+                        <!-- EDIT: Change to your LinkedIn -->
+                        <p><a href="#" target="_blank">linkedin.com/in/yourname</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🐙 GitHub</h3>
+                        <!-- EDIT: Change to your GitHub -->
+                        <p><a href="#" target="_blank">github.com/yourname</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🐦 Twitter</h3>
+                        <!-- EDIT: Change to your Twitter -->
+                        <p><a href="#" target="_blank">twitter.com/yourname</a></p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form">
+                    <!-- Name field -->
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <!-- Email field -->
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <!-- Message field -->
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <!-- Submit button -->
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Copyright text -->
+            <p>&copy; 2024 Your Name. All rights reserved. | Crafted with ❤️</p>
+            <!-- Social media links -->
+            <div class="social-links">
+                <a href="#" class="social-link">LinkedIn</a>
+                <a href="#" class="social-link">GitHub</a>
+                <a href="#" class="social-link">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript file (makes things interactive) -->
+    <script src="script.js"></script>
+</body>
+</html>
